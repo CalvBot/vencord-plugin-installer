@@ -12,5 +12,12 @@
         "repo": "CalvBot/vencord-voicestreams",
         "branch": "main",
         "description": "Each person in a call gets their own volume-mixer app"
+    },
+    {
+        "name": "VideoCompressor",
+        "folder": "videoCompressor",
+        "repo": "CalvBot/vencord-video-compressor",
+        "branch": "master",
+        "description": "Trims and compresses videos that are too big to upload"
     }
 ]

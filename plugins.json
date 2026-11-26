@@ -1,0 +1,16 @@
+[
+    {
+        "name": "XMedia",
+        "folder": "xMedia",
+        "repo": "CalvBot/vencord-x-media",
+        "branch": "main",
+        "description": "/x <link> posts the video, GIF or images of a post on X as files"
+    },
+    {
+        "name": "VoiceStreams",
+        "folder": "voiceStreams",
+        "repo": "CalvBot/vencord-voicestreams",
+        "branch": "main",
+        "description": "Each person in a call gets their own volume-mixer app"
+    }
+]

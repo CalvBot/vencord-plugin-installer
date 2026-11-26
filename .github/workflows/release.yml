@@ -1,0 +1,30 @@
+# Builds the installer and publishes it as a release. Runs when a version tag (v1.0.0, ...) is
+# pushed, or by hand. The exe people download is the one built here from this source.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: dotnet build -c Release -nologo
+
+      - name: Checksum
+        shell: bash
+        run: sha256sum bin/Release/net48/VencordPluginInstaller.exe
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: bin/Release/net48/VencordPluginInstaller.exe
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('build-{0}', github.run_number) }}
+          prerelease: ${{ github.ref_type != 'tag' }}

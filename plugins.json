@@ -1,6 +1,7 @@
 [
     {
         "name": "ShareMedia",
+        "was": ["XMedia"],
         "folder": "shareMedia",
         "repo": "CalvBot/vencord-share-media",
         "branch": "main",

@@ -37,6 +37,8 @@ namespace VencordPluginInstaller
         public string repo;
         public string branch;
         public string description;
+        /// <summary>Names the plugin had before a rename, so it stays ticked for people who installed it under one</summary>
+        public List<string> was;
 
         public bool IsValid() =>
             Regex.IsMatch(name ?? "", @"^[A-Za-z0-9_]{1,40}$") &&
@@ -480,7 +482,7 @@ namespace VencordPluginInstaller
             status.Text = "Getting the plugin list";
             plugins = await Task.Run(() => installer.LoadIndex());
             var last = installer.LastInstalled();
-            foreach (var p in plugins) list.Items.Add(p.name + "  -  " + p.description, last.Contains(p.name));
+            foreach (var p in plugins) list.Items.Add(p.name + "  -  " + p.description, last.Contains(p.name) || (p.was ?? new List<string>()).Any(last.Contains));
             status.Text = installer.VencordInstalled ? "" : "Vencord isn't installed yet.";
             install.Enabled = true;
         }

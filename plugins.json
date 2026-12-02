@@ -1,10 +1,10 @@
 [
     {
-        "name": "XMedia",
-        "folder": "xMedia",
-        "repo": "CalvBot/vencord-x-media",
+        "name": "ShareMedia",
+        "folder": "shareMedia",
+        "repo": "CalvBot/vencord-share-media",
         "branch": "main",
-        "description": "/x <link> posts the video, GIF or images of a post on X as files"
+        "description": "/share <link> posts the video, GIF or images of a post on X or a pin on Pinterest as files"
     },
     {
         "name": "VoiceStreams",

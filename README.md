@@ -17,7 +17,7 @@ Vencord's own installer and choose Repair.
 
 | Plugin | What it does |
 | --- | --- |
-| [XMedia](https://github.com/CalvBot/vencord-x-media) | `/x <link>` posts the video, GIF or images of a post on X as files |
+| [ShareMedia](https://github.com/CalvBot/vencord-share-media) | `/share <link>` posts the video, GIF or images of a post on X or a pin on Pinterest as files |
 | [VoiceStreams](https://github.com/CalvBot/vencord-voicestreams) | Each person in a voice call gets their own app in the volume mixer |
 | [VideoCompressor](https://github.com/CalvBot/vencord-video-compressor) | Trims and compresses videos that are too big to upload |
 
